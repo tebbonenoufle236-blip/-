@@ -362,3 +362,97 @@ a {
         font-size: 13px;
     }
 }
+
+/* ========== قسم الاشتراك ========== */
+.subscribe {
+    padding: 70px 20px;
+    background-color: #f0f4f8;
+}
+
+.subscribe h2 {
+    text-align: center;
+    color: #1a1a2e;
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+
+/* ========== النموذج نفسه ========== */
+.subscribe-form {
+    max-width: 500px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 35px 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+/* ========== كل مجموعة حقل ========== */
+.form-group {
+    margin-bottom: 20px;
+}
+
+/* ========== العناوين فوق الحقول ========== */
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #333333;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* ========== حقول الإدخال ========== */
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+    color: #333333;
+    background-color: #fafafa;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+/* لما المستخدم يضغط داخل الحقل */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.15);
+    background-color: #ffffff;
+}
+
+/* ========== مربع الموافقة ========== */
+.form-group.checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.form-group.checkbox input {
+    width: auto;
+    margin: 0;
+}
+
+.form-group.checkbox label {
+    margin: 0;
+    font-weight: normal;
+    font-size: 14px;
+}
+
+/* ========== زر الإرسال ========== */
+.subscribe-form .btn {
+    width: 100%;
+    margin-top: 10px;
+    padding: 14px;
+    font-size: 16px;
+    cursor: pointer;
+    border: none;
+}
+
+.subscribe-form .btn:hover {
+    background-color: #2980b9;
+}
