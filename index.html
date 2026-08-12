@@ -111,6 +111,60 @@
         </div>
     </section>
 
+  <section class="subscribe" id="subscribe">
+        <div class="container">
+            <h2>اشترك الآن وابدأ التعلم</h2>
+    
+            <form action="#" method="post" class="subscribe-form">
+                
+                <!-- الاسم -->
+                <div class="form-group">
+                    <label for="name">الاسم الكامل</label>
+                    <input type="text" id="name" name="name" placeholder="اكتب اسمك هنا" required>
+                </div>
+    
+                <!-- الإيميل -->
+                <div class="form-group">
+                    <label for="email">البريد الإلكتروني</label>
+                    <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                </div>
+    
+                <!-- رقم الهاتف -->
+                <div class="form-group">
+                    <label for="phone">رقم الهاتف</label>
+                    <input type="tel" id="phone" name="phone" placeholder="05xxxxxxxx">
+                </div>
+    
+                <!-- اختيار الخطة -->
+                <div class="form-group">
+                    <label for="plan">اختر الخطة</label>
+                    <select id="plan" name="plan">
+                        <option value="">-- اختر --</option>
+                        <option value="basic">أساسي - $12</option>
+                        <option value="pro">احترافي - $25</option>
+                        <option value="advanced">متقدم - $55</option>
+                    </select>
+                </div>
+    
+                <!-- رسالة -->
+                <div class="form-group">
+                    <label for="message">رسالة (اختياري)</label>
+                    <textarea id="message" name="message" rows="4" placeholder="اكتب رسالتك هنا..."></textarea>
+                </div>
+    
+                <!-- موافقة -->
+                <div class="form-group checkbox">
+                    <input type="checkbox" id="agree" name="agree" required>
+                    <label for="agree">أوافق على الشروط والأحكام</label>
+                </div>
+    
+                <!-- زر الإرسال -->
+                <button type="submit" class="btn btn-primary">إرسال طلب الاشتراك</button>
+            </form>
+        </div>
+    </section>
+
+    
     <!-- ========== Footer ========== -->
     <footer class="footer">
         <div class="container">
