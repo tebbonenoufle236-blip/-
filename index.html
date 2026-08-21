@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MrNoufle SCHOOL - هل تريد أن تصبح قوي في تاريخ؟ اشترك معنا</title>
+    <title>MrNoufle SCHOOL - هل تريد أن تصبح قوي في برمجة؟ اشترك معنا</title>
     <link rel="stylesheet" href="MyStyleWeb.css">
 </head>
 <body>
@@ -11,12 +11,14 @@
     <!-- ========== Navbar ========== -->
     <nav class="navbar">
         <div class="container">
-            <a href="#" class="logo">MrNoufle SCHOOL</a>
-            <ul class="nav-links">
+            <a href="#" class="logo">Mr.Noufle SCHOOL</a>
+            <ul class="nav-links" id="navLinks">
                 <li><a href="#features">المميزات</a></li>
                 <li><a href="#pricing">الأسعار</a></li>
+                <li><a href="#subscribe">اشترك</a></li>
                 <li><a href="#cta">ابدأ الآن</a></li>
             </ul>
+            <button class="menu-toggle" id="menuToggle">☰</button>
         </div>
     </nav>
 
@@ -25,11 +27,12 @@
         <div class="container hero-content">
             <div class="hero-text">
                 <h1>معنا سوف تتعلم التاريخ خطوة بخطوة</h1>
-                <p>في هذا الموقع سوف نعلمك تاريخ الجزائر من البداية حتى الاستقلال سنة 1962.</p>
+                <p>في هذا الموقع سوف نعلمك برمجة مواقع الكترونية من صفر.</p>
                 <div class="hero-btns">
-                    <a href="#pricing" class="btn btn-primary">اضغط هنا لكي تشترك وتبدأ تعلم التاريخ</a>
+                    <a href="#pricing" class="btn btn-primary" id="subscribeBtn">اضغط هنا لكي تشترك وتبدأ تعلم برمجة</a>
                     <a href="#features" class="btn btn-outline">إذا كان لديك سؤال اتركه وسنجاوب عليه في أسرع وقت</a>
                 </div>
+                <p id="heroMessage"></p>
             </div>
             <div class="hero-image">
                 <img src="https://via.placeholder.com/500x320/4f46e5/ffffff?text=MrNoufle" alt="صورة توضيحية">
@@ -38,6 +41,10 @@
     </section>
 
     <!-- ========== Features ========== -->
+    <div class="container" style="text-align:center; margin-top:20px;">
+        <button id="toggleFeatures" class="btn btn-outline">إظهار / إخفاء المميزات</button>
+    </div>
+
     <section class="features" id="features">
         <div class="container">
             <h2 class="section-title">لماذا MrNoufle SCHOOL؟</h2>
@@ -74,8 +81,9 @@
                         <li>3 مشاريع</li>
                         <li>دعم عبر الموقع</li>
                     </ul>
-                    <a href="#" class="btn btn-outline">اختر الخطة</a>
+                    <a href="#subscribe" class="btn btn-outline">اختر الخطة</a>
                 </div>
+
                 <div class="price-card popular">
                     <div class="badge">الأكثر طلباً</div>
                     <h3>احترافي</h3>
@@ -86,8 +94,9 @@
                         <li>دعم مباشر</li>
                         <li>شهادة إتمام</li>
                     </ul>
-                    <a href="#" class="btn btn-primary">اختر الخطة</a>
+                    <a href="#subscribe" class="btn btn-primary">اختر الخطة</a>
                 </div>
+
                 <div class="price-card">
                     <h3>متقدم</h3>
                     <div class="price">$55<span>/شهر</span></div>
@@ -96,7 +105,7 @@
                         <li>مراجعة مشاريع</li>
                         <li>جلسات فردية</li>
                     </ul>
-                    <a href="#" class="btn btn-outline">اختر الخطة</a>
+                    <a href="#subscribe" class="btn btn-outline">اختر الخطة</a>
                 </div>
             </div>
         </div>
@@ -106,36 +115,32 @@
     <section class="cta" id="cta">
         <div class="container">
             <h2>جاهز تبدأ رحلتك مع MrNoufle SCHOOL؟</h2>
-            <p>انضم لآلاف المتعلمين وتعلّم تاريخ الجزائر معنا.</p>
-            <a href="#" class="btn btn-primary">إنشاء حساب مجاني للبدء</a>
+            <p>انضم لآلاف المتعلمين وتعلّم برمجة.</p>
+            <a href="#subscribe" class="btn btn-primary">إنشاء حساب مجاني للبدء</a>
         </div>
     </section>
 
-  <section class="subscribe" id="subscribe">
+    <!-- ========== Subscribe Form ========== -->
+    <section class="subscribe" id="subscribe">
         <div class="container">
             <h2>اشترك الآن وابدأ التعلم</h2>
-    
-            <form action="#" method="post" class="subscribe-form">
-                
-                <!-- الاسم -->
+
+            <form class="subscribe-form" id="subscribeForm">
                 <div class="form-group">
                     <label for="name">الاسم الكامل</label>
-                    <input type="text" id="name" name="name" placeholder="اكتب اسمك هنا" required>
+                    <input type="text" id="name" name="name" placeholder="اكتب اسمك هنا">
                 </div>
-    
-                <!-- الإيميل -->
+
                 <div class="form-group">
                     <label for="email">البريد الإلكتروني</label>
-                    <input type="email" id="email" name="email" placeholder="example@email.com" required>
+                    <input type="email" id="email" name="email" placeholder="example@email.com">
                 </div>
-    
-                <!-- رقم الهاتف -->
+
                 <div class="form-group">
                     <label for="phone">رقم الهاتف</label>
                     <input type="tel" id="phone" name="phone" placeholder="05xxxxxxxx">
                 </div>
-    
-                <!-- اختيار الخطة -->
+
                 <div class="form-group">
                     <label for="plan">اختر الخطة</label>
                     <select id="plan" name="plan">
@@ -145,33 +150,30 @@
                         <option value="advanced">متقدم - $55</option>
                     </select>
                 </div>
-    
-                <!-- رسالة -->
+
                 <div class="form-group">
-                    <label for="message">رسالة (اختياري)</label>
-                    <textarea id="message" name="message" rows="4" placeholder="اكتب رسالتك هنا..."></textarea>
+                    <label for="userMessage">رسالة (اختياري)</label>
+                    <textarea id="userMessage" name="userMessage" rows="4" placeholder="اكتب رسالتك هنا..."></textarea>
                 </div>
-    
-                <!-- موافقة -->
+
                 <div class="form-group checkbox">
-                    <input type="checkbox" id="agree" name="agree" required>
+                    <input type="checkbox" id="agree" name="agree">
                     <label for="agree">أوافق على الشروط والأحكام</label>
                 </div>
-    
-                <!-- زر الإرسال -->
+
                 <button type="submit" class="btn btn-primary">إرسال طلب الاشتراك</button>
+                <p id="formMessage"></p>
             </form>
         </div>
     </section>
 
-    
     <!-- ========== Footer ========== -->
     <footer class="footer">
         <div class="container">
             <div class="footer-content">
                 <div class="footer-brand">
                     <h3>MrNoufle SCHOOL</h3>
-                    <p>منصة عربية جزائرية لتعلم تطوير الويب والتاريخ.</p>
+                    <p>منصة عربية جزائرية لتعلم تطوير الويب .</p>
                 </div>
                 <div class="footer-links">
                     <a href="#">الشروط</a>
@@ -184,5 +186,13 @@
         </div>
     </footer>
 
+    <script src="MyJavaWeb.js"></script>
 </body>
 </html>
+   
+          
+   
+                    
+      
+   
+         
