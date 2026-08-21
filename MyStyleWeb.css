@@ -362,6 +362,7 @@ a {
         font-size: 13px;
     }
 }
+/* ========== قسم الاشتراك ========== */
 .subscribe {
     padding: 70px 20px;
     background-color: #f0f4f8;
@@ -453,4 +454,98 @@ a {
 
 .subscribe-form .btn:hover {
     background-color: #2980b9;
+}
+
+/* زر القائمة مخفي في الكمبيوتر */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #f0c14b;
+    cursor: pointer;
+}
+
+/* على الشاشات الصغيرة */
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: #111827;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        left: 0;
+        padding: 20px;
+        text-align: center;
+        gap: 15px;
+        border-bottom: 2px solid #b8860b;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .navbar .container {
+        flex-wrap: wrap;
+        position: relative;
+    }
+}
+
+/* رسالة النموذج */
+#formMessage,
+#heroMessage {
+    margin-top: 10px;
+    font-size: 14px;
+    min-height: 20px;
+}
+
+/* النافبار بعد التمرير */
+.navbar.scrolled {
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+/* قائمة الجوال */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: #f0c14b;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        width: 100%;
+        background: #111827;
+        position: absolute;
+        top: 60px;
+        right: 0;
+        left: 0;
+        padding: 20px;
+        text-align: center;
+        gap: 15px;
+        border-bottom: 2px solid #b8860b;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .navbar .container {
+        position: relative;
+        flex-wrap: wrap;
+    }
 }
